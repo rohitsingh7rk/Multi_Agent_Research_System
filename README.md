@@ -137,38 +137,22 @@ Before committing, check that .env and .venv are ignored. Retain accurate source
 
 To display screenshots, run the application, capture screenshots without credentials, and save them as images/dashboard.png and images/report.png. Then append this Markdown to README.md, using the actual filenames:
 
-~~~markdown
-## Screenshots
 ## Application Screenshots
 
-### Screenshot 1
+### Dashboard
 ![Dashboard](images/ph1.png)
 
-### Screenshot 2
+### Research Workflow
 ![Research Workflow](images/ph2.png)
 
-### Screenshot 3
+### Research Report
 ![Research Report](images/ph3.png)
 
-### Screenshot 4
+### Agent Feedback
 ![Agent Feedback](images/ph4.png)
-### Screenshot 5
+
+### Conclusion
 ![Conclusion Feedback](images/ph5.png)
-
-### Dashboard
-![Dashboard](images/dashboard.png)
-
-### Research report
-![Research report](images/report.png)
-~~~
-
-Save and push the changes:
-
-~~~powershell
-git add README.md images/
-git commit -m "Add application screenshots"
-git push
-~~~
 
 ## Limitations and source credit
 
