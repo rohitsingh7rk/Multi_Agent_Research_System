@@ -154,9 +154,6 @@ To display screenshots, run the application, capture screenshots without credent
 ### Conclusion
 ![Conclusion Feedback](images/ph5.png)
 
-## Limitations and source credit
-
-The live report is AI-generated and must be checked against retrieved sources. Source IDs do not guarantee every claim is accurate or that sources are independent. Web search can be incomplete or outdated; extraction can fail due to provider availability or site restrictions. There is no user authentication, multi-user isolation, durable job queue, or production quota enforcement. The app is intended for local educational use, not publicly exposing without further controls.
 
 **Author** 
 
